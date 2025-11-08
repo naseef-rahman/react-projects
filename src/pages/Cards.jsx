@@ -8,10 +8,26 @@ import Card from 'react-bootstrap/Card';
 import Carousel from 'react-bootstrap/Carousel';
 import ExampleCarouselImage from '../components/ExampleCarouselImage'
 
-
-function Cards() {
+const tasks = [
+  { id: 1, task: "Buy groceries" },
+  { id: 2, task: "Complete React assignment" },
+  { id: 3, task: "Call the electrician" },
+  { id: 4, task: "Read a new book" },
+];
+function Cards(props) {
+  const names=["kiran","divya"];
   return (
     <div>
+      <ul>
+        {tasks.map((task)=>(
+          <li key={task.id}>{task.name}</li>
+        ))}
+      </ul>
+      <ul>
+        {names.map((name,index)=>
+          <li key={index}>{name}</li>
+        )}
+      </ul>
       <Navbar expand="lg" className="bg-body-tertiary">
       <Container>
         <Navbar.Brand href="#home">React-Bootstrap</Navbar.Brand>
@@ -95,8 +111,12 @@ function Cards() {
         </Carousel.Caption>
       </Carousel.Item>
     </Carousel>
+
+<h1>hloo pro,{props.score}</h1>
+<h2>{props.isPassed?"passed":failed}</h2>
     
     </div>
+
      
   )
 }

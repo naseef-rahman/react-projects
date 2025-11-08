@@ -9,7 +9,7 @@ import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
 
-export default function Sample() {
+export default function Sample(props) {
   const headingstyle={
     backgroundColor:"black",
     color:"red",
@@ -24,6 +24,7 @@ export default function Sample() {
   return (
 
     <>
+    <h1>hello {props.name}</h1>
     {/* <Navbar/>
       <h1 style={headingstyle}>react</h1>
       <p className='p1'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate libero rerum quibusdam inventore voluptatibus, necessitatibus hic, totam odit error blanditiis laboriosam et corrupti excepturi, maxime perspiciatis nostrum aspernatur quas harum.</p>

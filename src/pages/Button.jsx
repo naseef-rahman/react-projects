@@ -3,7 +3,7 @@ import React from 'react'
 import { useState } from 'react';
 // import Button from 'react-bootstrap/Button';
 // import Modal from 'react-bootstrap/Modal';
-function Button() {
+function Button(props) {
 
   //   const [show, setShow] = useState(false);
 
@@ -36,7 +36,8 @@ function Button() {
           </Button>
         </Modal.Footer>
       </Modal> */}
-
+<h2>hi{props.name}</h2>
+<h3>daa{props.group}</h3>
       
     </>
   )
